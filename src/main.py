@@ -6,7 +6,7 @@ from logic.score_calculator import Score_calculator
 def main():
     number_to_guess= make_rand(1,100)
     score= Score_calculator()
-    
+    \
     
     while True:
         geuss= validator(1,100)
